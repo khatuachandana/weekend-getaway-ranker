@@ -1,0 +1,6 @@
+  City  Final_Score
+4         Sikkim     0.552556
+2           Puri     0.540800
+0     Darjeeling     0.538656
+3  Shantiniketan     0.488424
+1          Digha     0.462162
